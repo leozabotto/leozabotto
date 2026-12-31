@@ -15,20 +15,14 @@
 
 I've spent 5+ years in software engineering, and what I enjoy most is taking a real problem all the way to a working product.
 
-## 🚀 Now
-
-| | |
-|---|---|
-| **At work** | Building solutions for Open Finance |
-| **On the side** | Creating my portfolio and personal projects |
+- 🚀 **At work:** building solutions for Open Finance
+- 🔭 **On the side:** creating my portfolio and personal projects
 
 ## ⚙️ How I work
 
-| | |
-|---|---|
-| **Problem first** | I pick the technology that fits the problem |
-| **End to end** | From the interface to the database |
-| **AI in the loop** | AI tools help me build and ship faster |
+- **Problem first:** I pick the technology that fits the problem
+- **End to end:** from the interface to the database
+- **AI in the loop:** AI tools help me build and ship faster
 
 ## 🎓 Education
 
